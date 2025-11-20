@@ -1,50 +1,60 @@
-# Welcome to your Expo app 👋
+# 📱 provaclientes-rn
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este é um aplicativo móvel de gestão de clientes desenvolvido em **React Native** (usando Expo) que consome uma API externa para autenticação e listagem de dados.
 
-## Get started
+## 🔑 Credenciais de Teste
 
-1. Install dependencies
+Utilize as seguintes credenciais para acessar a aplicação:
 
-   ```bash
-   npm install
-   ```
+| Campo | Valor |
+| :--- | :--- |
+| **Email** | `mobile@iftm.edu.br` |
+| **Senha** | `mobile123` |
 
-2. Start the app
+## 🚀 Como Rodar a Aplicação
 
-   ```bash
-   npx expo start
-   ```
+Siga estes passos simples para iniciar o aplicativo no seu dispositivo móvel:
 
-In the output, you'll find options to open the app in a
+### Pré-requisitos
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1.  **Node.js e npm/yarn:** Devem estar instalados na sua máquina.
+2.  **Expo Go App:** Baixe o aplicativo "Expo Go" na App Store (iOS) ou Google Play Store (Android).
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Passos de Execução
 
-## Get a fresh project
+1.  **Instalar Dependências:** No terminal, dentro da pasta do projeto, instale as dependências:
+    ```bash
+    npm install
+    # ou
+    # yarn install
+    ```
 
-When you're ready, run:
+2.  **Iniciar o Servidor Expo:** Inicie o servidor de desenvolvimento:
+    ```bash
+    npx expo start
+    ```
 
-```bash
-npm run reset-project
-```
+3.  **Visualizar no Celular:**
+    * Um QR Code será exibido no terminal e no seu navegador.
+    * Abra o **aplicativo Expo Go** no seu celular.
+    * Use a câmera do seu celular para **ler o QR Code** exibido no terminal ou no navegador.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+O aplicativo será carregado automaticamente no seu dispositivo.
 
-## Learn more
+## 🔑 Credenciais de Autenticação
 
-To learn more about developing your project with Expo, look at the following resources:
+Para acessar o aplicativo, utilize as seguintes credenciais de teste:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+| Campo | Valor |
+| :--- | :--- |
+| **Email** | `mobile@iftm.edu.br` |
+| **Senha** | `mobile123` |
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## ⚠️ Observação
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Este aplicativo utiliza uma API hospedada no serviço gratuito [onrender.com](https://extensaoiii-api.onrender.com). Devido ao plano de hospedagem ser gratuito, o servidor pode hibernar após um período de inatividade.
+
+- **Consequência:** As primeiras requisições (principalmente o login inicial) podem demorar mais que o normal ou, em alguns casos, falhar.
+- **Solução:** Caso ocorra um erro de conexão ou *timeout*, por favor, aguarde alguns segundos e tente a operação de login novamente. O servidor deve estar ativo após a primeira tentativa, permitindo o funcionamento normal do aplicativo.
