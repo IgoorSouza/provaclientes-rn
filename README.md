@@ -58,3 +58,9 @@ Este aplicativo utiliza uma API hospedada no serviço gratuito [onrender.com](ht
 
 - **Consequência:** As primeiras requisições (principalmente o login inicial) podem demorar mais que o normal ou, em alguns casos, falhar.
 - **Solução:** Caso ocorra um erro de conexão ou *timeout*, por favor, aguarde alguns segundos e tente a operação de login novamente. O servidor deve estar ativo após a primeira tentativa, permitindo o funcionamento normal do aplicativo.
+
+## Telas
+
+<img src="https://github.com/user-attachments/assets/1aa15584-81da-47ba-bae0-176893e29527" alt="Tela de Login" width="300"/>
+<img src="https://github.com/user-attachments/assets/26e664e4-d849-46d6-9d25-a8bd6a65e00c" alt="Tela Inicial - Lista de Clientes" width="300"/>
+<img src="https://github.com/user-attachments/assets/a279b9b2-6f72-4c1a-a09c-0fbeb7cc42c4" alt="Tela de Detalhes do Cliente" width="300"/>
